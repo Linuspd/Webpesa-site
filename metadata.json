@@ -1,0 +1,6 @@
+{
+  "name": "WebPesa",
+  "description": "WebPesa — Jifunze na uwasiliane kwa Kiswahili huku ukifuatilia mapato, salio, na miamala yako kwa usalama.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
